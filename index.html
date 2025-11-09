@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O Dada Khalandar - MERN Stack Developer</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen">
+    <div class="loader">
+      <div class="loader-text">Loading Portfolio...</div>
+      <div class="loader-bar">
+        <div class="loader-progress"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Animated Background -->
+  <div class="animated-bg"></div>
+  <div id="particles-js"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top navsection">
+    <div class="container">
+      <a class="navbar-brand logo" href="#home">DK</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <div class="social-nav ms-4">
+          <a href="https://www.linkedin.com/in/o-dada-khalandar-858641252/" target="_blank"><i
+              class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/ODadaKhalandar" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="mailto:imkhalandar@gmail.com?subject=Portfolio%20Inquiry&body=Hello%20Khalandar,">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section full-vh">
+    <div class="hero-content">
+      <div class="profile-photo-container">
+        <img src="assets/images/dk.jpg" alt="O Dada Khalandar" class="profile-photo">
+        <div class="profile-glow"></div>
+        <div class="photo-frame"></div>
+      </div>
+      <h1 class="hero-title glitch" data-text="O Dada Khalandar">O Dada Khalandar</h1>
+      <h2 class="typewriter-text">MERN Stack Developer</h2>
+      <p class="tagline">Building scalable solutions with clean code and modern technologies</p>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-number" data-count="4">0</div>
+          <div class="stat-label">Projects</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number" data-count="1+">0</div>
+          <div class="stat-label">Years Exp</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number" data-count="2">0</div>
+          <div class="stat-label">Clients</div>
+        </div>
+      </div>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">
+          <i class="fas fa-rocket me-2"></i>View Projects
+        </a>
+        <a href="#contact" class="btn btn-outline-primary">
+          <i class="fas fa-paper-plane me-2"></i>Get In Touch
+        </a>
+        <a href="assets/docs/Khalandar_Resume.pdf" download="O_Dada_Khalandar_Resume.pdf" class="btn btn-secondary">
+          <i class="fas fa-download me-2"></i>Download CV
+        </a>
+      </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section section-padding">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">Passionate developer crafting digital experiences</p>
+      </div>
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <div class="about-content">
+            <div class="about-text">
+              <p>I'm a passionate <span class="highlight">MERN Stack Developer</span> with expertise in building
+                scalable web applications. Currently working at The Fortune Group, I specialize in developing CRM, HRM,
+                and ERP systems using modern technologies and best practices.</p>
+
+              <div class="about-features">
+                <div class="feature">
+                  <i class="fas fa-code"></i>
+                  <div>
+                    <h4>Clean Code</h4>
+                    <p>Writing maintainable and efficient code</p>
+                  </div>
+                </div>
+                <div class="feature">
+                  <i class="fas fa-mobile-alt"></i>
+                  <div>
+                    <h4>Responsive Design</h4>
+                    <p>Perfect experience on all devices</p>
+                  </div>
+                </div>
+                <div class="feature">
+                  <i class="fas fa-rocket"></i>
+                  <div>
+                    <h4>Performance</h4>
+                    <p>Fast and optimized applications</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="about-image">
+            <div class="floating-card">
+              <i class="fab fa-react"></i>
+              <h4>Frontend Expert</h4>
+              <p>React.js & Modern CSS</p>
+            </div>
+            <div class="floating-card">
+              <i class="fab fa-node-js"></i>
+              <h4>Backend Developer</h4>
+              <p>Node.js & Express</p>
+            </div>
+            <div class="floating-card">
+              <i class="fas fa-database"></i>
+              <h4>Database</h4>
+              <p>MongoDB & MySQL</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills-section section-padding">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Technical Skills</h2>
+        <p class="section-subtitle">Technologies I work with</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3>Frontend</h3>
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>React.js</span>
+                <span>88%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="88"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>JavaScript</span>
+                <span>90%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="90"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>HTML/CSS</span>
+                <span>95%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="95"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3>Backend</h3>
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Node.js</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="85"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Express.js</span>
+                <span>87%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="87"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Python/Django</span>
+                <span>80%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="80"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3>Database & Tools</h3>
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>MongoDB</span>
+                <span>83%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="83"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>MySQL</span>
+                <span>78%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="78"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Git/GitHub</span>
+                <span>90%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="90"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skills Marquee -->
+      <div class="skills-marquee">
+        <div class="marquee-content">
+          <span class="marquee-item"><i class="fab fa-react"></i> React</span>
+          <span class="marquee-item"><i class="fab fa-js"></i> JavaScript</span>
+          <span class="marquee-item"><i class="fab fa-node-js"></i> Node.js</span>
+          <span class="marquee-item"><i class="fas fa-database"></i> MongoDB</span>
+          <span class="marquee-item"><i class="fab fa-python"></i> Python</span>
+          <span class="marquee-item"><i class="fas fa-brain"></i> AI/ML</span>
+          <span class="marquee-item"><i class="fab fa-git-alt"></i> Git</span>
+          <span class="marquee-item"><i class="fab fa-html5"></i> HTML5</span>
+          <span class="marquee-item"><i class="fab fa-css3-alt"></i> CSS3</span>
+          <span class="marquee-item"><i class="fab fa-bootstrap"></i> Bootstrap</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects-section section-padding">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">Some of my recent work</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card">
+          <div class="project-image">
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="#" class="project-link" title="Live Demo">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+                <a href="#" class="project-link" title="Source Code">
+                  <i class="fab fa-github"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-badge">CRM System</div>
+          </div>
+          <div class="project-content">
+            <h3>Enterprise CRM</h3>
+            <p>Complete Customer Relationship Management system built with MERN stack for efficient business operations.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">Express</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card">
+          <div class="project-image">
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="#" class="project-link" title="Live Demo">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+                <a href="#" class="project-link" title="Source Code">
+                  <i class="fab fa-github"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-badge">AI/ML</div>
+          </div>
+          <div class="project-content">
+            <h3>Language Translator</h3>
+            <p>Neural Machine Translation system for Indian languages with 85%+ BLEU score using TensorFlow.</p>
+            <div class="project-tech">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">TensorFlow</span>
+              <span class="tech-tag">NLP</span>
+              <span class="tech-tag">Deep Learning</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card">
+          <div class="project-image">
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="#" class="project-link" title="Live Demo">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+                <a href="#" class="project-link" title="Source Code">
+                  <i class="fab fa-github"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-badge">ERP System</div>
+          </div>
+          <div class="project-content">
+            <h3>Business ERP</h3>
+            <p>Enterprise Resource Planning system with HRM and inventory management modules.</p>
+            <div class="project-tech">
+              <span class="tech-tag">MERN</span>
+              <span class="tech-tag">Redux</span>
+              <span class="tech-tag">JWT</span>
+              <span class="tech-tag">REST API</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="experience-section section-padding">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Work Experience</h2>
+        <p class="section-subtitle">My professional journey</p>
+      </div>
+
+      <div class="timeline">
+        <!-- Experience 1 -->
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-date">2024 - Present</div>
+            <h3>The Fortune Group</h3>
+            <h4>MERN Stack Developer</h4>
+            <p>Developing CRM, HRM, and ERP systems with modern web technologies. Building scalable solutions with clean
+              architecture and best practices.</p>
+            <div class="timeline-tech">
+              <span>React</span>
+              <span>Node.js</span>
+              <span>MongoDB</span>
+              <span>Express</span>
+              <span>Tailwind CSS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience 2 -->
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-date">2023 - 2024</div>
+            <h3>IBM | Roomen Technology</h3>
+            <h4>AI/ML Intern</h4>
+            <p>Built Neural Machine Translation system for Indian languages. Implemented deep learning models and
+              achieved 85%+ BLEU score.</p>
+            <div class="timeline-tech">
+              <span>Python</span>
+              <span>TensorFlow</span>
+              <span>NLP</span>
+              <span>Deep Learning</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience 3 -->
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-date">2022 - 2023</div>
+            <h3>Technosoft Solutions</h3>
+            <h4>Django Intern</h4>
+            <p>Developed secure web applications with Django framework. Implemented user authentication and database
+              operations.</p>
+            <div class="timeline-tech">
+              <span>Django</span>
+              <span>Python</span>
+              <span>MySQL</span>
+              <span>HTML/CSS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="education-section section-padding">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Education</h2>
+        <p class="section-subtitle">My academic background</p>
+      </div>
+
+      <div class="education-grid">
+        <div class="education-card">
+          <div class="education-icon">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <div class="education-content">
+            <h3>Government Engineering College Raichur</h3>
+            <h4>Bachelor of Engineering</h4>
+            <div class="education-date">2021 - 2025</div>
+            <p>Computer Science Engineering</p>
+          </div>
+        </div>
+
+        <div class="education-card">
+          <div class="education-icon">
+            <i class="fas fa-school"></i>
+          </div>
+          <div class="education-content">
+            <h3>YJR - 12th/PUC</h3>
+            <h4>Pre-University Course</h4>
+            <div class="education-date">2019 - 2021</div>
+            <p>Science Stream</p>
+          </div>
+        </div>
+
+        <div class="education-card">
+          <div class="education-icon">
+            <i class="fas fa-book"></i>
+          </div>
+          <div class="education-content">
+            <h3>BSV - 10th</h3>
+            <h4>Secondary School</h4>
+            <div class="education-date">2018 - 2019</div>
+            <p>State Board</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section section-padding">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Let's Work Together</h2>
+        <p class="section-subtitle">Get in touch for opportunities</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Get In Touch</h3>
+          <p>I'm always interested in new opportunities and challenges. Let's discuss your project!</p>
+
+          <div class="contact-methods">
+            <div class="contact-method">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-details">
+                <h4>Email</h4>
+                <p>imkhalandar@gmail.com</p>
+                <a href="mailto:imkhalandar@gmail.com">Send Email</a>
+              </div>
+            </div>
+
+            <div class="contact-method">
+              <div class="contact-icon">
+                <i class="fab fa-linkedin"></i>
+              </div>
+              <div class="contact-details">
+                <h4>LinkedIn</h4>
+                <p>O Dada Khalandar</p>
+                <a href="https://www.linkedin.com/in/o-dada-khalandar-858641252/" target="_blank">Connect</a>
+              </div>
+            </div>
+
+            <div class="contact-method">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="contact-details">
+                <h4>Location</h4>
+                <p>Bangalore, India</p>
+                <a href="https://maps.google.com/?q=Bangalore" target="_blank">View Map</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-container">
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <input type="text" name="name" class="form-control" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+              <input type="email" name="email" class="form-control" placeholder="Your Email" required>
+            </div>
+            <div class="form-group">
+              <input type="text" name="subject" class="form-control" placeholder="Subject" required>
+            </div>
+            <div class="form-group">
+              <textarea class="form-control" name="message" rows="5" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">
+              <i class="fas fa-paper-plane me-2"></i>Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-info">
+          <h3>O Dada Khalandar</h3>
+          <p>MERN Stack Developer building the future with code</p>
+        </div>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/in/o-dada-khalandar-858641252/" target="_blank">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="https://github.com/ODadaKhalandar" target="_blank">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="mailto:imkhalandar@gmail.com">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 O Dada Khalandar. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <div class="back-to-top">
+    <i class="fas fa-arrow-up"></i>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
